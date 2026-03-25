@@ -1,0 +1,170 @@
+{
+  "users": [
+    {
+      "id": "13ed",
+      "name": "Gayathri Thiruvenkadasamy",
+      "email": "gayathri.mymailid@gmail.com",
+      "number": "987654321",
+      "password": "Test123"
+    },
+    {
+      "id": "6b8c",
+      "name": "test",
+      "email": "test@gmail.com",
+      "number": "987654321",
+      "password": "Test123"
+    },
+    {
+      "id": "251d",
+      "name": "test2",
+      "email": "test2@gmail.com",
+      "number": "987654321",
+      "password": "Test123"
+    },
+    {
+      "id": "5e71",
+      "name": "Gayathri",
+      "email": "gayathri@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "55kg",
+      "height": "180cm"
+    },
+    {
+      "id": "6f20",
+      "name": "user",
+      "email": "user@gmail.com",
+      "number": "987654321",
+      "password": "User123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "60kg",
+      "height": "170kg"
+    },
+    {
+      "id": "65ac",
+      "name": "naresh",
+      "email": "naresh@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "31-45",
+      "gender": "male",
+      "goal": "Loose Weight",
+      "weight": "150kg",
+      "height": "176cm"
+    },
+    {
+      "id": "bd47",
+      "name": "jai",
+      "email": "jai@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "20kg",
+      "height": "140cm"
+    },
+    {
+      "id": "1aec",
+      "name": "Gayathri",
+      "email": "gayathri@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "50kg",
+      "height": "170cm"
+    },
+    {
+      "id": "c38a",
+      "name": "test3",
+      "email": "usertest@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "59kg",
+      "height": "170cm"
+    },
+    {
+      "id": "89d6",
+      "name": "jaiTest",
+      "email": "jaitest@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "20kg",
+      "height": "140cm"
+    },
+    {
+      "id": "deb8",
+      "name": "test",
+      "email": "test5@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "20kg",
+      "height": "132cm"
+    },
+    {
+      "id": "df76",
+      "name": "test",
+      "email": "test6@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "50kg",
+      "height": "150cm"
+    },
+    {
+      "id": "52c7",
+      "name": "Test",
+      "email": "test7@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "50",
+      "height": "156"
+    },
+    {
+      "id": "3a3f",
+      "name": "Mithresh",
+      "email": "test8@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "31-45",
+      "gender": "female",
+      "goal": "Loose Weight",
+      "weight": "50",
+      "height": "158"
+    },
+    {
+      "id": "ad69",
+      "name": "test",
+      "email": "test10@gmail.com",
+      "number": "987654321",
+      "password": "Test123",
+      "age": "18-30",
+      "gender": "male",
+      "goal": "Gain Muscle",
+      "weight": "50",
+      "height": "156"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
